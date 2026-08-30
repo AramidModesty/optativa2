@@ -1,0 +1,21 @@
+Supuestos y decisiones iniciales
+---------------------------------
+¿Qué se asume?
+	- La empresa tiene un inventario, una base de clientes, y una base de repartidores
+	- La empresa lleva registros de los pedidos realizados
+	- La empresa tiene acceso a celulares y/o computadoras de capacidad suficiente para usar una aplicación simple
+	- Un pedido tiene los estados de entregado y no entregado
+	- La aplicacion será usada por la empresa y el repartidor
+¿Qué decisiones se toman en un inicio?
+	Que el sistema tendra tres niveles de acceso:
+		- Administrador: Acceso total al sistema y a los niveles de visualizacion de la aplicación.
+		- Repartidor: Que solo puede ver y actualizar la cantidad cada objeto en el inventario así como añadir y editar rutas e incidiencias. Tambien puede cambiar el estado del pedido
+		- Cliente: Que puede realizar, editar, o cancelar pedidos así como ver el estado de sus pedidos y la cantidad disponible de los objetos en el inventario
+¿Qué aún no se sabe?
+	- En que tipo de base de datos o sistema de datos la empresa maneja la información
+	- El tipo de rutas que los repartidores podrían utilizar
+	- El sistema de rutas que los repartidores utilizan
+¿Qué habrá que confirmar luego?
+	- Si el cliente tendrá o no acceso al sistema
+	- Si lleva el seguimiento de la ubicación del pedido o será una ruta por estados
+	- Cuanta logica del negocio se desea que se encuentre en el sistema de visualización del sistema

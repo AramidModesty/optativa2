@@ -1,0 +1,25 @@
+Análisis del problema
+-----------------------
+¿Qué ocurre hoy?
+	La empresa recibe pedidos desde varios canales, maneja inventarios distribuidos, coordina entregas con diferentes
+rutas y repartidores, y no cuenta con una vista centralizada del estado real de cada pedido.
+
+¿Por qué es un problema?
+	Impide la cordinación correcta de la información entre el sistema del inventario, las rutas puestas, y los repartidores asignados a los pedidos.
+	
+¿Qué consecuencias tiene?
+	Genera duplicación de información, retrasos, errores operativos, y poca trazabilidad.
+
+¿Qué variables importan?
+	Para la visibilidad del sistema:
+		El tipo de sistema operativo del administrador del negocio, del cliente, y los repartidores
+		El sistema del inventario del cual se sacan los objetos para los pedidos
+		El sistema de rutas usado
+		Los posibles estados de los pedidos
+	Para la acción de entrega de pedido:
+		El numero de pedido requerido
+		El numero del cliente al que se entregara el pedido
+		La direccion del cliente al que se entregara el pedido
+		El tipo de repartidor requerido
+		El numero del repartidor al que se asignara el pedido
+		Los tipos de incidencias posibles
