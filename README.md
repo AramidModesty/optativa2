@@ -1,4 +1,4 @@
-Resumen ejecutivo
+# Resumen ejecutivo
 
 Nombre del producto:
 	Gestor de inventario y pedidos
