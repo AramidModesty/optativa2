@@ -1,16 +1,16 @@
 # Resumen ejecutivo
 
-Nombre del producto:
+## Nombre del producto
 
     Gestor de inventario y pedidos
 
-Problema principal a resolver:
+## Problema principal a resolver
 
     Una plataforma no cuenta con una vista centralizada del estado real de cada pedido, lo que genera duplicación
 
 de información, retrasos, errores operativos, y poca trazabilidad.
 
-Usuarios:
+## Usuarios
 
     - Clientes
 
@@ -30,7 +30,7 @@ Usuarios:
 
     - ERP o CRM interno
 
-Objetivos:
+## Objetivos
 
     Crear una plataforma con visualizacion centralizada que permita:
 
@@ -42,7 +42,7 @@ Objetivos:
 
         - Rastrear entregas y gestionar incidencias desde un único sistema.
 
-Alcance:
+## Alcance
 
     Toda entidad que requiera de un sistema de visualizacion de envio local de pedidos como son:
 
